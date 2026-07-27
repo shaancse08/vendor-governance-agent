@@ -1,0 +1,17 @@
+BusinessPartner,BusinessPartnerCategory,BusinessPartnerFullName,OrganizationBPName1,OrganizationBPName2,SearchTerm1,SearchTerm2,BusinessPartnerIsBlocked,CreationDate,CreatedByUser,LastChangeDate,LastChangedByUser
+1000001,3,Rheinmetall Antriebstechnik GmbH,Rheinmetall Antriebstechnik GmbH,,RHEINMETALL,ANTRIEB,false,2021-03-11,MDG_BATCH,2021-03-11,MDG_BATCH
+1000002,3,Nordstahl Fertigungs GmbH,Nordstahl Fertigungs GmbH,,NORDSTAHL,FERTIGUNG,false,2020-07-02,MDG_BATCH,2020-07-02,MDG_BATCH
+1000003,3,Voss Elektronik AG,Voss Elektronik AG,,VOSS,ELEKTRONIK,false,2019-11-19,MDG_BATCH,2019-11-19,MDG_BATCH
+1000004,3,Bergmann Hydraulik GmbH,Bergmann Hydraulik GmbH,,BERGMANN,HYDRAULIK,false,2022-01-25,MDG_BATCH,2022-01-25,MDG_BATCH
+1000005,3,Delta Precisie B.V.,Delta Precisie B.V.,,DELTA,PRECISIE,false,2018-05-14,MDG_BATCH,2018-05-14,MDG_BATCH
+1000006,3,Wagner Logistik & Service GmbH,Wagner Logistik & Service GmbH,,WAGNER,LOGISTIK,false,2020-09-30,MDG_BATCH,2020-09-30,MDG_BATCH
+1000007,3,Schmidt Maschinenbau GmbH,Schmidt Maschinenbau GmbH,,SCHMIDT,MASCHINENBAU,false,2019-02-18,BUYER_ESSEN,2019-02-18,BUYER_ESSEN
+1000008,3,Schmidt Maschinenbau GmbH,Schmidt Maschinenbau GmbH,,SCHMIDT,MASCHINENBAU,false,2023-06-04,BUYER_DUISBURG,2023-06-04,BUYER_DUISBURG
+1000009,3,Krueger Industrietechnik GmbH,Krueger Industrietechnik GmbH,,KRUEGER,INDUSTRIETECHNIK,false,2017-08-09,MDG_BATCH,2017-08-09,MDG_BATCH
+1000010,3,Kruger Industrietechnik GmbH & Co. KG,Kruger Industrietechnik GmbH & Co. KG,,KRUGER,INDUSTRIE,false,2024-01-22,BUYER_MUELHEIM,2024-01-22,BUYER_MUELHEIM
+1000011,3,Falkenberg Werkzeugbau GmbH,Falkenberg Werkzeugbau GmbH,,FALKENBERG,WERKZEUGBAU,false,2015-04-01,MDG_BATCH,2015-04-01,MDG_BATCH
+1000012,3,Falkenberg Werkzeugbau GmbH,Falkenberg Werkzeugbau GmbH,,FALKENBERG,WERKZEUGBAU,false,2025-11-03,BUYER_WUPPERTAL,2025-11-03,BUYER_WUPPERTAL
+1000013,3,Ostwald Blechbearbeitung GmbH,Ostwald Blechbearbeitung GmbH,,OSTWALD,BLECHBEARBEITUNG,false,2016-10-12,MDG_BATCH,2016-10-12,MDG_BATCH
+1000014,3,Terhoeven Feinmechanik GmbH,Terhoeven Feinmechanik GmbH,,TERHOEVEN,FEINMECHANIK,false,2018-03-27,MDG_BATCH,2018-03-27,MDG_BATCH
+1000015,3,Meyer Antriebstechnik GmbH,Meyer Antriebstechnik GmbH,,MEYER,ANTRIEBSTECHNIK,false,2020-02-14,MDG_BATCH,2020-02-14,MDG_BATCH
+1000016,3,Meier Antriebstechnik GmbH,Meier Antriebstechnik GmbH,,MEIER,ANTRIEBSTECHNIK,false,2021-12-05,MDG_BATCH,2021-12-05,MDG_BATCH

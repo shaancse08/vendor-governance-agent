@@ -1,0 +1,49 @@
+@server=http://localhost:4004
+
+### Get all Business Partners
+GET {{server}}/odata/v4/vendor-governance/BusinessPartners
+
+### Get all Business Partner Addresses
+GET {{server}}/odata/v4/vendor-governance/BusinessPartnerAddresses
+
+### Get all Business Partner Banks
+GET {{server}}/odata/v4/vendor-governance/BusinessPartnerBanks
+
+### Get all Business Partner Tax Numbers
+GET {{server}}/odata/v4/vendor-governance/BusinessPartnerTaxNumbers
+
+### Get all Duplicate Match Policies
+GET {{server}}/odata/v4/vendor-governance/DuplicateMatchPolicy
+
+### Get all Duplicate Candidates
+GET {{server}}/odata/v4/vendor-governance/DuplicateCandidates
+
+### Get all Governance Logs
+GET {{server}}/odata/v4/vendor-governance/GovernanceLog
+
+### Get all Job Runs
+GET {{server}}/odata/v4/vendor-governance/JobRuns
+
+### Get all Business Partners with addresses, banks, and tax numbers expanded
+GET {{server}}/odata/v4/vendor-governance/BusinessPartners?$expand=to_BusinessPartnerAddress,to_BusinessPartnerBank,to_BusinessPartnerTaxNumber
+
+### Get all Business Partner Addresses
+GET {{server}}/odata/v4/vendor-governance/BusinessPartnerAddresses
+
+### Get all Business Partner Banks
+GET {{server}}/odata/v4/vendor-governance/BusinessPartnerBanks
+
+### Get all Business Partner Tax Numbers
+GET {{server}}/odata/v4/vendor-governance/BusinessPartnerTaxNumbers
+
+### Get all Duplicate Match Policies
+GET {{server}}/odata/v4/vendor-governance/DuplicateMatchPolicy
+
+### Get all Duplicate Candidates with vendors, policy, winner, and loser expanded
+GET {{server}}/odata/v4/vendor-governance/DuplicateCandidates?$expand=vendorA,vendorB,appliedPolicy,winner,loser
+
+### Get all Governance Logs with candidate expanded
+GET {{server}}/odata/v4/vendor-governance/GovernanceLog?$expand=candidate
+
+### Get all Job Runs
+GET {{server}}/odata/v4/vendor-governance/JobRuns

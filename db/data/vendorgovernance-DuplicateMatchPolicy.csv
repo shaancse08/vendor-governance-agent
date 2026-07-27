@@ -1,0 +1,2 @@
+ID,policyName,description,autoMergeThreshold,reviewThreshold,isActive
+4e492ddc-15ba-4ba7-8cc1-5e54c9d6b0f5,Standard Vendor Duplicate Policy,"Default v1 policy: candidates scoring at/above autoMergeThreshold are auto-executed and logged; candidates at/above reviewThreshold but below auto-merge are routed to a steward for approval; below reviewThreshold, candidates are not raised at all.",95.00,70.00,true
